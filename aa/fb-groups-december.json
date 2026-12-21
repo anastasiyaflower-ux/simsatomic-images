@@ -1,0 +1,35 @@
+{
+  "texts": {
+    "A": "В праздничные дни собрания Анонимных Алкоголиков на русском языке проходят как обычно — онлайн и в городах Испании.\n🗓 Расписание по городам: https://aaru.es/groups/\n📞 Инфолиния (звонок, WhatsApp): +34 617 227 782\nGrupo de habla rusa",
+    "B": "В праздничные дни собрания Анонимных Алкоголиков на русском языке в Мадриде проходят как обычно.\n🗓 Среда, 19:00–20:30, C. de Elvas, 2, Carabanchel\nДругие города и онлайн: https://aaru.es/groups/\n📞 Инфолиния (звонок, WhatsApp): +34 617 227 782\nGrupo de habla rusa",
+    "V": "В праздничные дни собрания Анонимных Алкоголиков на русском языке проходят как обычно — онлайн и в городах Испании.\n📞 Инфолиния (звонок, WhatsApp): +34 617 227 782\nGrupo de habla rusa"
+  },
+  "images": {
+    "A": "https://raw.githubusercontent.com/anastasiyaflower-ux/simsatomic-images/main/aa/2026-12-holidays.jpg",
+    "B": "https://raw.githubusercontent.com/anastasiyaflower-ux/simsatomic-images/main/aa/2026-12-holidays.jpg",
+    "V": "https://raw.githubusercontent.com/anastasiyaflower-ux/simsatomic-images/main/aa/2026-12-holidays-nosite.jpg"
+  },
+  "posts": [
+    {"date":"2026-12-21","group":"https://www.facebook.com/groups/332443753949101","name":"Объявления Мадрид","text":"B"},
+    {"date":"2026-12-22","group":"https://www.facebook.com/groups/480778534615491","name":"Доска объявлений Испании","text":"A","note":"Некоммерческие посты бесплатны после одобрения модератором; если просят оплату, не платить, сообщить Насте."},
+    {"date":"2026-12-22","group":"https://www.facebook.com/groups/RusosEnMalaga","name":"Русская Malaga","text":"V"},
+    {"date":"2026-12-23","group":"https://www.facebook.com/groups/4ru.publicidad","name":"Реклама и объявления в Испании","text":"A"},
+    {"date":"2026-12-23","group":"https://www.facebook.com/groups/valenciana","name":"Испания, Валенсия, Аликанте, Кастельон","text":"V","note":"Реклама только по средам."},
+    {"date":"2026-12-24","group":"https://www.facebook.com/groups/551818435279660","name":"Русскоговорящая Испания","text":"A"},
+    {"date":"2026-12-24","group":"https://www.facebook.com/groups/asturiaspain","name":"Русскоязычная Астурия","text":"A"},
+    {"date":"2026-12-25","group":"https://www.facebook.com/groups/russian.espana","name":"Русскоязычная Испания","text":"A","note":"Объявления только пн и пт."},
+    {"date":"2026-12-25","group":"https://www.facebook.com/groups/russiansinmadrid","name":"Русские в Мадриде","text":"B"},
+    {"date":"2026-12-26","group":"https://www.facebook.com/groups/uslugi.info","name":"Услуги в Испании","text":"A"},
+    {"date":"2026-12-26","group":"https://www.facebook.com/groups/449053035293552","name":"Доска объявлений Аликанте","text":"V"},
+    {"date":"2026-12-27","group":"https://www.facebook.com/groups/advinspain","name":"Объявления и реклама в Испании","text":"A"},
+    {"date":"2026-12-27","group":"https://www.facebook.com/groups/261010866897587","name":"Бильбао. Страна Басков","text":"A"},
+    {"date":"2026-12-28","group":"https://www.facebook.com/groups/757983231288935","name":"Доска объявлений N1 в Испании","text":"A"},
+    {"date":"2026-12-28","group":"https://www.facebook.com/groups/955189376814727","name":"Астурия для русскоязычных","text":"A","note":"Реклама бесплатна по понедельникам."},
+    {"date":"2026-12-29","group":"https://www.facebook.com/groups/2673880476142971","name":"Испания | Работа | Объявления | Помощь","text":"A"},
+    {"date":"2026-12-29","group":"https://www.facebook.com/groups/692232108992086","name":"Торревьеха. Всё от А до Я","text":"V"},
+    {"date":"2026-12-30","group":"https://www.facebook.com/groups/1018345935599631","name":"Объявления Испании","text":"A"},
+    {"date":"2026-12-30","group":"https://www.facebook.com/groups/1739168450020360","name":"Наши в Мадриде","text":"B"},
+    {"date":"2026-12-31","group":"https://www.facebook.com/groups/vivoenEspana","name":"Я живу в Испании","text":"A"},
+    {"date":"2026-12-31","group":"https://www.facebook.com/groups/734496337287568","name":"Объявления Валенсии","text":"V"}
+  ]
+}
