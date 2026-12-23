@@ -83,73 +83,179 @@
    "date": "2026-12-24",
    "name": "Old Kingdom: Tiled Game Table Recolor",
    "url": "https://www.curseforge.com/sims4/build-buy/old-kingdom-tiled-game-table-recolor",
-   "board_id": "1112952195354599594"
+   "board_id": "1112952195354599594",
+   "facts": "Recolor of the EA game table: carved wooden game table with hand-painted tiles inspired by old Spanish and Moorish ceramics; all game interactions kept. 11 swatches (different tile each).",
+   "pack": "Base game compatible",
+   "images": [
+    "https://media.forgecdn.net/attachments/description/null/description_60aeeda4-e176-43ee-b3b5-fdd527cf99a3.png",
+    "https://media.forgecdn.net/attachments/description/null/description_b372ac5f-6e5e-4383-b215-4816112e2c9e.png",
+    "https://media.forgecdn.net/attachments/description/null/description_78fd9cea-3ebf-4ad8-b8ec-72ed5e8b28b4.png",
+    "https://media.forgecdn.net/attachments/description/null/description_9f009040-cc94-4533-a281-d7a61b6028fd.png"
+   ],
+   "image_captions_on_page": false
   },
   {
    "date": "2026-12-24",
    "name": "Rose Brocade: Peplum Romper & Laced Boots",
    "url": "https://www.curseforge.com/sims4/create-a-sim/rose-brocade-peplum-romper-laced-boots",
-   "board_id": "1112952195354663779"
+   "board_id": "1112952195354663779",
+   "facts": "Brocade set with embroidered roses and gold details: Peplum Romper (corset-style top, peplum, puffed shorts; 6 swatches) and Laced Boots (knee-high open-toe, satin ribbon lacing, carved gold heel; 11 swatches). Female, Teen to Elder.",
+   "pack": "Base game compatible, no packs required",
+   "images": [
+    "https://media.forgecdn.net/attachments/description/null/description_9f594912-a496-42fb-bbb2-30aa1b97ac05.png",
+    "https://media.forgecdn.net/attachments/description/null/description_665aadfb-ae73-469c-ba59-bab8a1cbe16a.png"
+   ],
+   "image_notes": [
+    "placed right after the Peplum Romper section (likely romper, not certain)",
+    "placed right after the Laced Boots section (likely boots, not certain)"
+   ],
+   "image_captions_on_page": false
   },
   {
    "date": "2026-12-25",
    "name": "Old Kingdom: Fur Bedroll Recolor",
    "url": "https://www.curseforge.com/sims4/build-buy/old-kingdom-fur-bedroll-recolor",
-   "board_id": "1112952195354599594"
+   "board_id": "1112952195354599594",
+   "facts": "Fur-and-straw bedroll for castle servants, squires and travellers; recolor of the 'Under the Stars Bedroll Sleeping Bag'. 4 swatches (cowhide, dark brown, light fur, golden fur).",
+   "pack": "The Sims 4 Horse Ranch expansion pack is required",
+   "images": [
+    "https://media.forgecdn.net/attachments/description/null/description_0b7a5590-3b6a-4d7b-85a6-f62456e69626.png",
+    "https://media.forgecdn.net/attachments/description/null/description_579a4f0d-a6e3-4828-a36a-2704881a173c.png"
+   ],
+   "image_captions_on_page": false
   },
   {
    "date": "2026-12-25",
    "name": "Moo Fur Set: Dress, Gloves & Boots",
    "url": "https://www.curseforge.com/sims4/create-a-sim/moo-fur-set-dress-gloves-boots",
-   "board_id": "1112952195354766612"
+   "board_id": "1112952195354766612",
+   "facts": "Fur set in cowhide prints and wild natural furs: Fur Dress (short, raw natural edge), Fur Gloves (fingerless, knitted cuffs), Fur Boots (fluffy knee-high). 7 swatches each. Female, Teen to Elder.",
+   "pack": "Base game compatible, no packs required",
+   "images": [
+    "https://media.forgecdn.net/attachments/description/null/description_fcfc7d35-f3c1-48a2-b120-a7fcf16837cb.png",
+    "https://media.forgecdn.net/attachments/description/null/description_88860deb-be87-49a7-948d-9c0b5912bd99.png",
+    "https://media.forgecdn.net/attachments/description/null/description_03cc29f7-e69e-42a9-b7af-e8e17559b183.png",
+    "https://media.forgecdn.net/attachments/description/null/description_60c84849-06c0-481f-a6cc-a5eaf74b39cd.png"
+   ],
+   "image_captions_on_page": false
   },
   {
    "date": "2026-12-26",
    "name": "Old Kingdom: Fur Play Mat Recolor",
    "url": "https://www.curseforge.com/sims4/build-buy/old-kingdom-fur-play-mat-recolor",
-   "board_id": "1112952195354599594"
+   "board_id": "1112952195354599594",
+   "facts": "Rustic infant play mat with bent-wood frame, soft fur and little wooden toys; recolor of the EA infant play mat. 12 swatches.",
+   "pack": "Base Game",
+   "images": [
+    "https://media.forgecdn.net/attachments/description/null/description_3952db97-5eca-4102-bffe-d52a9de36967.png",
+    "https://media.forgecdn.net/attachments/description/null/description_841dd95a-a949-4d4c-a329-b4700fa173be.png",
+    "https://media.forgecdn.net/attachments/description/null/description_810778af-c494-48c4-acc8-05aad1c9eef4.png"
+   ],
+   "image_captions_on_page": false
   },
   {
    "date": "2026-12-26",
    "name": "\"My Eco Home\" Modern Recycler",
    "url": "https://www.curseforge.com/sims4/build-buy/my-eco-home-modern-recycler",
-   "board_id": "1112952195355652892"
+   "board_id": "1112952195355652892",
+   "facts": "Modern recolor of the home recycler with natural wood textures and clean design. 8 recolors.",
+   "pack": null,
+   "pack_note": "No pack stated in the description; CurseForge file label says 'Eco Lifestyle'. Do not claim a required pack.",
+   "images": [
+    "https://media.forgecdn.net/attachments/description/null/description_39ba339a-a393-4281-9bc5-865e8453c142.png",
+    "https://media.forgecdn.net/attachments/description/null/description_8f544467-f659-4134-8747-ce457b8c3f0b.png",
+    "https://media.forgecdn.net/attachments/description/null/description_5007bd46-d06f-45e7-b432-4c4fb84d3f7c.png",
+    "https://media.forgecdn.net/attachments/description/null/description_0744d2ac-2483-4a68-9948-aecc32eb737e.png"
+   ],
+   "image_captions_on_page": false
   },
   {
    "date": "2026-12-27",
    "name": "Hermetic Protocol",
    "url": "https://www.curseforge.com/sims4/mods/hermetic-protocol-1-0",
-   "board_id": "1112952195354644678"
+   "board_id": "1112952195354644678",
+   "facts": "Gameplay mod: global safety system across all worlds; Sims wear a helmet that shuts out negative environmental effects, immunity to Mother Plant spores; toggled via the mailbox. For adults, teens and children.",
+   "pack": "Base Game",
+   "images": [
+    "https://media.forgecdn.net/attachments/description/null/description_93337c8a-7749-4cc4-8308-058b67ba29b6.png",
+    "https://media.forgecdn.net/attachments/description/null/description_4ff8b22c-af18-4b8b-99da-778f6bf3ed2c.png",
+    "https://media.forgecdn.net/attachments/description/null/description_297b599a-a9d9-45da-9910-40d0b6648d9b.png",
+    "https://media.forgecdn.net/attachments/description/null/description_5edee578-08b1-430c-81c8-35e77f0cbca1.png"
+   ],
+   "image_captions_on_page": false
   },
   {
    "date": "2026-12-27",
    "name": "Sunny Openwork Knitted Mini Dress",
    "url": "https://www.curseforge.com/sims4/create-a-sim/sunny-openwork-knitted-mini-dress",
-   "board_id": "1112952195354663779"
+   "board_id": "1112952195354663779",
+   "facts": "Knitted mini dress with fitted top and openwork skirt. 26 swatches. Feminine, Teen (page tags).",
+   "pack": "Base Game Compatible",
+   "images": [
+    "https://media.forgecdn.net/attachments/description/null/description_1887720d-23f9-4679-8179-0cfb62ddd935.png",
+    "https://media.forgecdn.net/attachments/description/null/description_80b5804f-b7ff-4665-9437-773f5a7612c9.png",
+    "https://media.forgecdn.net/attachments/description/null/description_3efd2512-7cd4-4093-aa56-26dd6a5836b8.png"
+   ],
+   "image_captions_on_page": false
   },
   {
    "date": "2026-12-28",
    "name": "\"My Eco Home\" Wooden Toddler Pool",
    "url": "https://www.curseforge.com/sims4/build-buy/my-eco-home-wooden-toddler-pool",
-   "board_id": "1112952195355652892"
+   "board_id": "1112952195355652892",
+   "facts": "Eco-friendly wooden recolor of the toddler pool with natural timber textures, instead of bright plastic. 7 swatches.",
+   "pack": null,
+   "pack_note": "No pack stated in the description; CurseForge file label says 'Seasons'. Do not claim a required pack.",
+   "images": [
+    "https://media.forgecdn.net/attachments/description/null/description_1f297692-b8f2-490c-bb55-b7fa0b200230.png",
+    "https://media.forgecdn.net/attachments/description/null/description_93582837-a012-421e-8e03-b8dc81de6762.png",
+    "https://media.forgecdn.net/attachments/description/null/description_48024232-bf37-45db-b5b2-7b68b64312e8.png"
+   ],
+   "image_captions_on_page": false
   },
   {
    "date": "2026-12-28",
    "name": "Urban Venom Body",
    "url": "https://www.curseforge.com/sims4/create-a-sim/urban-venom-body",
-   "board_id": "1112952195354663779"
+   "board_id": "1112952195354663779",
+   "facts": "Asymmetrical leather bodysuit with a single long sleeve and structured waist belt. 23 swatches. Feminine, Adult (page tags).",
+   "pack": "Base Game",
+   "images": [
+    "https://media.forgecdn.net/attachments/description/null/description_41062549-1e49-42ef-a9c9-0a1b5ca82de5.png",
+    "https://media.forgecdn.net/attachments/description/null/description_c9ae4489-419b-4da5-9fda-92d42b68543c.png",
+    "https://media.forgecdn.net/attachments/description/null/description_52a75061-ab9e-407e-bfb0-c01a3eae3577.png"
+   ],
+   "image_captions_on_page": false
   },
   {
    "date": "2026-12-29",
    "name": "Harlequin Bunny Ears",
    "url": "https://www.curseforge.com/sims4/create-a-sim/harlequin-bunny-ears",
-   "board_id": "1112952195354766612"
+   "board_id": "1112952195354766612",
+   "facts": "Bunny ears head accessory for a Halloween / harlequin costume look; pairs with the Harlequin Vintage Jumpsuit. 8 swatches. Feminine, Adult (page tags).",
+   "pack": "Base Game",
+   "images": [
+    "https://media.forgecdn.net/attachments/description/null/description_a8e0e36f-d711-48ab-86ec-dae7776d3e1f.png",
+    "https://media.forgecdn.net/attachments/description/null/description_fbb3ad79-402d-40ec-8eb0-ead23e2e6d7f.png",
+    "https://media.forgecdn.net/attachments/description/null/description_7672a498-86b3-4a88-a8b6-ec06abd75873.png"
+   ],
+   "image_captions_on_page": false
   },
   {
    "date": "2026-12-29",
    "name": "Plumbobers Anonymous",
    "url": "https://www.curseforge.com/sims4/mods/plumbobers-anonymous",
-   "board_id": "1112952195354766612"
+   "board_id": "1112952195354766612",
+   "facts": "Script gameplay mod: a ten-step recovery program for The Sims 4 with meetings, a sponsor, sobriety chips, relapse and a 'Recover' aspiration.",
+   "pack": "Base game, no packs needed",
+   "images": [
+    "https://media.forgecdn.net/attachments/description/null/description_421b83d4-c7c3-40b7-9ce7-0cbf19487d5f.png",
+    "https://media.forgecdn.net/attachments/description/null/description_c9b17b80-ec11-43f9-85c2-aa2caef7ccb9.png",
+    "https://media.forgecdn.net/attachments/description/null/description_7748a1f6-8638-43eb-9888-59a53e22f3d4.png",
+    "https://media.forgecdn.net/attachments/description/null/description_7fba4f22-796d-4d32-ae62-7d114f7061f8.png",
+    "https://media.forgecdn.net/attachments/description/null/description_984c3aa8-ae22-4956-ad81-06235a508806.png"
+   ],
+   "image_captions_on_page": false
   }
  ]
 }
