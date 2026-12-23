@@ -1,0 +1,655 @@
+{
+ "about": "План публикаций аккаунта «Есть Решение» (Барселона и Каталония). Только местные группы; общеиспанские ведёт «Выход Есть». Не больше 2 постов в день, пауза между постами не меньше 1 часа. months: all — каждый месяц, odd — январь/март/…, even — февраль/апрель/….",
+ "account": "Есть Решение",
+ "excluded": {
+  "823607145558796": "группа недоступна для аккаунта «Есть Решение» (23.12.2026)"
+ },
+ "text": "TODO",
+ "groups": [
+  {
+   "group": "https://www.facebook.com/groups/811338899553664",
+   "name": "Объявления в Барселоне",
+   "region": "Барселона",
+   "days_of_month": [
+    1,
+    16
+   ],
+   "months": "all"
+  },
+  {
+   "group": "https://www.facebook.com/groups/bcn.info",
+   "name": "БАРСЕЛОНА – ИНФО",
+   "region": "Барселона",
+   "days_of_month": [
+    1
+   ],
+   "months": "odd"
+  },
+  {
+   "group": "https://www.facebook.com/groups/slavyanskayabarcelona",
+   "name": "СЛАВЯНСКАЯ БАРСЕЛОНА",
+   "region": "Барселона",
+   "days_of_month": [
+    1
+   ],
+   "months": "even"
+  },
+  {
+   "group": "https://www.facebook.com/groups/645942139217652",
+   "name": "Справочник Барселоны",
+   "region": "Барселона",
+   "days_of_month": [
+    2
+   ],
+   "months": "all"
+  },
+  {
+   "group": "https://www.facebook.com/groups/devochkitarragona",
+   "name": "Девочки и мальчики Таррагона, Салоу",
+   "region": "Таррагона",
+   "days_of_month": [
+    2
+   ],
+   "months": "odd"
+  },
+  {
+   "group": "https://www.facebook.com/groups/SalouRusa",
+   "name": "Русская Salou",
+   "region": "Таррагона",
+   "days_of_month": [
+    2
+   ],
+   "months": "even"
+  },
+  {
+   "group": "https://www.facebook.com/groups/barcelonamaresme",
+   "name": "Испания | Каталония | Барселона | Maresme",
+   "region": "Барселона",
+   "days_of_month": [
+    3,
+    18
+   ],
+   "months": "all"
+  },
+  {
+   "group": "https://www.facebook.com/groups/ukraniansinbarcelona",
+   "name": "Українці в Барселоні (New in Barcelona)",
+   "region": "Барселона (укр.)",
+   "days_of_month": [
+    3
+   ],
+   "months": "odd"
+  },
+  {
+   "group": "https://www.facebook.com/groups/183064658896720",
+   "name": "Барселона для Українців",
+   "region": "Барселона (укр.)",
+   "days_of_month": [
+    3
+   ],
+   "months": "even"
+  },
+  {
+   "group": "https://www.facebook.com/groups/gentes.catalan",
+   "name": "Барселона Каталуния Объявления",
+   "region": "Барселона",
+   "days_of_month": [
+    4
+   ],
+   "months": "all"
+  },
+  {
+   "group": "https://www.facebook.com/groups/511015257086058",
+   "name": "Русскоговорящие в Барселоне",
+   "region": "Барселона",
+   "days_of_month": [
+    5,
+    20
+   ],
+   "months": "all"
+  },
+  {
+   "group": "https://www.facebook.com/groups/rusas.rusos.barcelona",
+   "name": "Rusas y Rusos en Barcelona",
+   "region": "Барселона",
+   "days_of_month": [
+    5
+   ],
+   "months": "odd"
+  },
+  {
+   "group": "https://www.facebook.com/groups/270875648301520",
+   "name": "Русскоязычная Барселона и пригороды",
+   "region": "Барселона",
+   "days_of_month": [
+    5
+   ],
+   "months": "even"
+  },
+  {
+   "group": "https://www.facebook.com/groups/829147767229340",
+   "name": "Доска объявлений – Барселона",
+   "region": "Барселона",
+   "days_of_month": [
+    6
+   ],
+   "months": "all"
+  },
+  {
+   "group": "https://www.facebook.com/groups/489047374826471",
+   "name": "Salou",
+   "region": "Таррагона",
+   "days_of_month": [
+    6
+   ],
+   "months": "odd"
+  },
+  {
+   "group": "https://www.facebook.com/groups/nash.salou",
+   "name": "НАШ САЛОУ!",
+   "region": "Таррагона",
+   "days_of_month": [
+    6
+   ],
+   "months": "even"
+  },
+  {
+   "group": "https://www.facebook.com/groups/537635061803129",
+   "name": "БАРСЕЛОНА",
+   "region": "Барселона",
+   "days_of_month": [
+    7,
+    22
+   ],
+   "months": "all"
+  },
+  {
+   "group": "https://www.facebook.com/groups/ukrainiansbarcelona",
+   "name": "Українці | Барселона",
+   "region": "Барселона (укр.)",
+   "days_of_month": [
+    7
+   ],
+   "months": "odd"
+  },
+  {
+   "group": "https://www.facebook.com/groups/uaenbarcelona",
+   "name": "Ucranianos en Barcelona / Українці Барселони",
+   "region": "Барселона (укр.)",
+   "days_of_month": [
+    7
+   ],
+   "months": "even"
+  },
+  {
+   "group": "https://www.facebook.com/groups/271858111494847",
+   "name": "Русские в Барселоне",
+   "region": "Барселона",
+   "days_of_month": [
+    8
+   ],
+   "months": "all"
+  },
+  {
+   "group": "https://www.facebook.com/groups/839138447596862",
+   "name": "Барселона онлайн",
+   "region": "Барселона",
+   "days_of_month": [
+    9,
+    24
+   ],
+   "months": "all"
+  },
+  {
+   "group": "https://www.facebook.com/groups/2318381971570321",
+   "name": "Девочки Барселоны и окрестностей (Baix Llobregat)",
+   "region": "Пригороды",
+   "days_of_month": [
+    9
+   ],
+   "months": "odd"
+  },
+  {
+   "group": "https://www.facebook.com/groups/anuncios.barcelona.gratis",
+   "name": "Anuncios Barcelona Gratis",
+   "region": "Барселона",
+   "days_of_month": [
+    9
+   ],
+   "months": "even"
+  },
+  {
+   "group": "https://www.facebook.com/groups/devochki.casteldefels.gavamar.sitges",
+   "name": "Девочки Кастельдефельс, Гава, Ситжес",
+   "region": "Пригороды",
+   "days_of_month": [
+    10
+   ],
+   "months": "odd"
+  },
+  {
+   "group": "https://www.facebook.com/groups/devochki.sabadell.terrassa",
+   "name": "Девочки и мальчики Сабадель, Террасса",
+   "region": "Пригороды",
+   "days_of_month": [
+    10
+   ],
+   "months": "even"
+  },
+  {
+   "group": "https://www.facebook.com/groups/930715078985548",
+   "name": "ANUNCIOS / ОБЪЯВЛЕНИЯ БАРСЕЛОНА",
+   "region": "Барселона",
+   "days_of_month": [
+    11,
+    26
+   ],
+   "months": "all"
+  },
+  {
+   "group": "https://www.facebook.com/groups/devochki.blanes",
+   "name": "Девочки и мальчики Бланеса",
+   "region": "Коста-Брава",
+   "days_of_month": [
+    11
+   ],
+   "months": "odd"
+  },
+  {
+   "group": "https://www.facebook.com/groups/1243060612536559",
+   "name": "Жирона, Коста-Брава",
+   "region": "Жирона",
+   "days_of_month": [
+    11
+   ],
+   "months": "even"
+  },
+  {
+   "group": "https://www.facebook.com/groups/cataluna.anuncios",
+   "name": "БЕСПЛАТНЫЕ ОБЪЯВЛЕНИЯ БАРСЕЛОНА",
+   "region": "Барселона",
+   "days_of_month": [
+    12
+   ],
+   "months": "all"
+  },
+  {
+   "group": "https://www.facebook.com/groups/734124268389242",
+   "name": "Доска объявлений – Барселона, Кастельдефельс, Гава",
+   "region": "Пригороды",
+   "days_of_month": [
+    13
+   ],
+   "months": "all"
+  },
+  {
+   "group": "https://www.facebook.com/groups/devochki.bcn.es",
+   "name": "Девочки и мальчики Барселоны и пригородов 2026",
+   "region": "Барселона",
+   "days_of_month": [
+    13
+   ],
+   "months": "odd"
+  },
+  {
+   "group": "https://www.facebook.com/groups/baraholkabarsa",
+   "name": "Барахолка/Барселона/Испания",
+   "region": "Барселона",
+   "days_of_month": [
+    13
+   ],
+   "months": "even"
+  },
+  {
+   "group": "https://www.facebook.com/groups/141728069232889",
+   "name": "Барселона, Испания!",
+   "region": "Барселона",
+   "days_of_month": [
+    14
+   ],
+   "months": "all"
+  },
+  {
+   "group": "https://www.facebook.com/groups/274418109870064",
+   "name": "Barcelona / Барселона – Объявления",
+   "region": "Барселона",
+   "days_of_month": [
+    14
+   ],
+   "months": "odd"
+  },
+  {
+   "group": "https://www.facebook.com/groups/devochki.barcelona",
+   "name": "Девочки и мальчики Барселоны",
+   "region": "Барселона",
+   "days_of_month": [
+    14
+   ],
+   "months": "even"
+  },
+  {
+   "group": "https://www.facebook.com/groups/498908665841795",
+   "name": "БАРСЕЛОНА – русскоговорящие: реклама, новости",
+   "region": "Барселона",
+   "days_of_month": [
+    15
+   ],
+   "months": "all"
+  },
+  {
+   "group": "https://www.facebook.com/groups/427643749432064",
+   "name": "Таррагона-Салоу-Камбрильс-Реус",
+   "region": "Таррагона",
+   "days_of_month": [
+    15
+   ],
+   "months": "odd"
+  },
+  {
+   "group": "https://www.facebook.com/groups/510258446109845",
+   "name": "Сарафанное радио Ллорет-де-Мар",
+   "region": "Коста-Брава",
+   "days_of_month": [
+    15
+   ],
+   "months": "even"
+  },
+  {
+   "group": "https://www.facebook.com/groups/307757182106405",
+   "name": "Українці в Іспанії – Барселона",
+   "region": "Барселона (укр.)",
+   "days_of_month": [
+    16
+   ],
+   "months": "odd"
+  },
+  {
+   "group": "https://www.facebook.com/groups/577271531457951",
+   "name": "Дівчулі і hombres Барселони",
+   "region": "Барселона (укр.)",
+   "days_of_month": [
+    16
+   ],
+   "months": "even"
+  },
+  {
+   "group": "https://www.facebook.com/groups/adsbarcelona",
+   "name": "Барселона Объявления",
+   "region": "Барселона",
+   "days_of_month": [
+    17
+   ],
+   "months": "all"
+  },
+  {
+   "group": "https://www.facebook.com/groups/45289280974",
+   "name": "Русские (и не-) в Барселоне",
+   "region": "Барселона",
+   "days_of_month": [
+    18
+   ],
+   "months": "odd"
+  },
+  {
+   "group": "https://www.facebook.com/groups/1441461696076047",
+   "name": "Русские в Барселоне",
+   "region": "Барселона",
+   "days_of_month": [
+    18
+   ],
+   "months": "even"
+  },
+  {
+   "group": "https://www.facebook.com/groups/510351909316255",
+   "name": "Барселона ОБЪЯВЛЕНИЯ ДЛЯ ВСЕХ",
+   "region": "Барселона",
+   "days_of_month": [
+    19
+   ],
+   "months": "all"
+  },
+  {
+   "group": "https://www.facebook.com/groups/nasha.tarragona",
+   "name": "НАША ТАРРАГОНА!",
+   "region": "Таррагона",
+   "days_of_month": [
+    19
+   ],
+   "months": "odd"
+  },
+  {
+   "group": "https://www.facebook.com/groups/rusohablantes.en.tarragona",
+   "name": "РУССКОЯЗЫЧНАЯ ТАРРАГОНА!",
+   "region": "Таррагона",
+   "days_of_month": [
+    19
+   ],
+   "months": "even"
+  },
+  {
+   "group": "https://www.facebook.com/groups/227936197608977",
+   "name": "Українці в Барселоні / Ucranianos en Barcelona",
+   "region": "Барселона (укр.)",
+   "days_of_month": [
+    20
+   ],
+   "months": "odd"
+  },
+  {
+   "group": "https://www.facebook.com/groups/277895427881928",
+   "name": "Українці в Барселоні",
+   "region": "Барселона (укр.)",
+   "days_of_month": [
+    20
+   ],
+   "months": "even"
+  },
+  {
+   "group": "https://www.facebook.com/groups/slivcool",
+   "name": "Tablón de anuncios en Barcelona",
+   "region": "Барселона",
+   "days_of_month": [
+    21
+   ],
+   "months": "all"
+  },
+  {
+   "group": "https://www.facebook.com/groups/234607113560361",
+   "name": "Объявления Испания – Барселона!",
+   "region": "Барселона",
+   "days_of_month": [
+    22
+   ],
+   "months": "odd"
+  },
+  {
+   "group": "https://www.facebook.com/groups/1418658918394381",
+   "name": "моя барселона",
+   "region": "Барселона",
+   "days_of_month": [
+    22
+   ],
+   "months": "even"
+  },
+  {
+   "group": "https://www.facebook.com/groups/1751113391812967",
+   "name": "Желтые страницы в Барселоне",
+   "region": "Барселона",
+   "days_of_month": [
+    23
+   ],
+   "months": "all"
+  },
+  {
+   "group": "https://www.facebook.com/groups/3138898349695258",
+   "name": "Сабадель для всех",
+   "region": "Пригороды",
+   "days_of_month": [
+    23
+   ],
+   "months": "odd"
+  },
+  {
+   "group": "https://www.facebook.com/groups/486987070317206",
+   "name": "Виланова-и-ла-Желтру",
+   "region": "Таррагона",
+   "days_of_month": [
+    23
+   ],
+   "months": "even"
+  },
+  {
+   "group": "https://www.facebook.com/groups/1816797461901938",
+   "name": "Русская Жирона",
+   "region": "Жирона",
+   "days_of_month": [
+    24
+   ],
+   "months": "odd"
+  },
+  {
+   "group": "https://www.facebook.com/groups/devochki.girona",
+   "name": "Девочки и мальчики Жироны",
+   "region": "Жирона",
+   "days_of_month": [
+    24
+   ],
+   "months": "even"
+  },
+  {
+   "group": "https://www.facebook.com/groups/5742134282466586",
+   "name": "ИСПАНИЯ НАШ ДОМ | БАРСЕЛОНА",
+   "region": "Барселона",
+   "days_of_month": [
+    25
+   ],
+   "months": "all"
+  },
+  {
+   "group": "https://www.facebook.com/groups/2252270111683147",
+   "name": "Девочки-подружки! Барселона",
+   "region": "Барселона",
+   "days_of_month": [
+    26
+   ],
+   "months": "odd"
+  },
+  {
+   "group": "https://www.facebook.com/groups/1118265978598073",
+   "name": "Девочки Барселоны. И мальчики тоже",
+   "region": "Барселона",
+   "days_of_month": [
+    26
+   ],
+   "months": "even"
+  },
+  {
+   "group": "https://www.facebook.com/groups/2297579050382201",
+   "name": "НашЧат – Барселона",
+   "region": "Барселона",
+   "days_of_month": [
+    27
+   ],
+   "months": "all"
+  },
+  {
+   "group": "https://www.facebook.com/groups/devochki.badalona",
+   "name": "Девочки и мальчики Бадалоны",
+   "region": "Пригороды",
+   "days_of_month": [
+    27
+   ],
+   "months": "odd"
+  },
+  {
+   "group": "https://www.facebook.com/groups/devochki.mataro",
+   "name": "Девочки и мальчики Матаро",
+   "region": "Пригороды",
+   "days_of_month": [
+    27
+   ],
+   "months": "even"
+  },
+  {
+   "group": "https://www.facebook.com/groups/484086943623524",
+   "name": "Виланова, Калафель, Таррагона, Реус, Салоу",
+   "region": "Таррагона",
+   "days_of_month": [
+    28
+   ],
+   "months": "all"
+  },
+  {
+   "group": "https://www.facebook.com/groups/922497465088046",
+   "name": "Обо всём в Ллорет-де-Мар",
+   "region": "Коста-Брава",
+   "days_of_month": [
+    28
+   ],
+   "months": "odd"
+  },
+  {
+   "group": "https://www.facebook.com/groups/devochki.lloretdemar",
+   "name": "Девочки и мальчики Льорет-де-Мар",
+   "region": "Коста-Брава",
+   "days_of_month": [
+    28
+   ],
+   "months": "even"
+  },
+  {
+   "group": "https://www.facebook.com/groups/tarragona.anuncios",
+   "name": "ОБЪЯВЛЕНИЯ ТАРРАГОНА / САЛОУ",
+   "region": "Таррагона",
+   "days_of_month": [
+    29
+   ],
+   "months": "all"
+  },
+  {
+   "group": "https://www.facebook.com/groups/1398844380569020",
+   "name": "Українці в Бланес, Лорет, Тосса",
+   "region": "Коста-Брава (укр.)",
+   "days_of_month": [
+    29
+   ],
+   "months": "odd"
+  },
+  {
+   "group": "https://www.facebook.com/groups/630954527328816",
+   "name": "Українці в Таррагоні",
+   "region": "Таррагона (укр.)",
+   "days_of_month": [
+    29
+   ],
+   "months": "even"
+  },
+  {
+   "group": "https://www.facebook.com/groups/lloretdemarchat",
+   "name": "Льорет-де-Мар, Испания",
+   "region": "Коста-Брава",
+   "days_of_month": [
+    30
+   ],
+   "months": "all"
+  },
+  {
+   "group": "https://www.facebook.com/groups/170765566282140",
+   "name": "Русские в Каталонии",
+   "region": "Барселона",
+   "days_of_month": [
+    30
+   ],
+   "months": "odd"
+  },
+  {
+   "group": "https://www.facebook.com/groups/inna300587inna",
+   "name": "Барселона (Barna)",
+   "region": "Барселона",
+   "days_of_month": [
+    30
+   ],
+   "months": "even"
+  }
+ ]
+}
