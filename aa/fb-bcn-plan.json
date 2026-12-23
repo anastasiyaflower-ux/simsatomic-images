@@ -2,7 +2,12 @@
  "about": "План публикаций аккаунта «Есть Решение» (Барселона и Каталония). Только местные группы; общеиспанские ведёт «Выход Есть». Не больше 2 постов в день, пауза между постами не меньше 1 часа. months: all — каждый месяц, odd — январь/март/…, even — февраль/апрель/….",
  "account": "Есть Решение",
  "excluded": {
-  "823607145558796": "группа недоступна для аккаунта «Есть Решение» (23.12.2026)"
+  "823607145558796": "группа недоступна для аккаунта «Есть Решение» (23.12.2026)",
+  "nasha.tarragona": "пост «Есть Решение» висит на проверке у админа с 24.11.2025; правило «пригласи +25 человек» (проверено 23.12.2026)",
+  "427643749432064": "пост висит на проверке у админа с 07.10.2025 (проверено 23.12.2026)",
+  "devochkitarragona": "пост висит на проверке у админа с 06.11.2025; реклама через админа (проверено 23.12.2026)",
+  "489047374826471": "испаноязычная группа Салоу; пост висит на проверке у админа с 28.08.2026 (проверено 23.12.2026)",
+  "630954527328816": "украиноязычная; 3 поста висят на проверке у админа с 27.10.2026 (проверено 23.12.2026)"
  },
  "text": {
   "A": "Хотите бросить пить? Возможно, Анонимные Алкоголики смогут вам помочь. Русскоязычные собрания открыты для всех, у кого есть желание бросить пить. Без взносов и без регистрации.\n📍 Барселона: Plaça de Bonet i Muixí, 5 (метро L1, L5 Plaça de Sants)\nвторник и четверг 19:30–21:00, воскресенье 19:00–20:30\n📍 Таррагона: C/ Popular, 2, Parroquia de Sant Pau\nсуббота 17:00–18:30\n🗓 Онлайн-собрания и другие города: https://aaru.es/groups/\n📞 Инфолиния (звонок, WhatsApp): +34 617 227 782\nGrupo de habla rusa",
@@ -46,24 +51,6 @@
     2
    ],
    "months": "all"
-  },
-  {
-   "group": "https://www.facebook.com/groups/devochkitarragona",
-   "name": "Девочки и мальчики Таррагона, Салоу",
-   "region": "Таррагона",
-   "days_of_month": [
-    2
-   ],
-   "months": "odd"
-  },
-  {
-   "group": "https://www.facebook.com/groups/SalouRusa",
-   "name": "Русская Salou",
-   "region": "Таррагона",
-   "days_of_month": [
-    2
-   ],
-   "months": "even"
   },
   {
    "group": "https://www.facebook.com/groups/barcelonamaresme",
@@ -138,24 +125,6 @@
     6
    ],
    "months": "all"
-  },
-  {
-   "group": "https://www.facebook.com/groups/489047374826471",
-   "name": "Salou",
-   "region": "Таррагона",
-   "days_of_month": [
-    6
-   ],
-   "months": "odd"
-  },
-  {
-   "group": "https://www.facebook.com/groups/nash.salou",
-   "name": "НАШ САЛОУ!",
-   "region": "Таррагона",
-   "days_of_month": [
-    6
-   ],
-   "months": "even"
   },
   {
    "group": "https://www.facebook.com/groups/537635061803129",
@@ -341,15 +310,6 @@
    "months": "all"
   },
   {
-   "group": "https://www.facebook.com/groups/427643749432064",
-   "name": "Таррагона-Салоу-Камбрильс-Реус",
-   "region": "Таррагона",
-   "days_of_month": [
-    15
-   ],
-   "months": "odd"
-  },
-  {
    "group": "https://www.facebook.com/groups/510258446109845",
    "name": "Сарафанное радио Ллорет-де-Мар",
    "region": "Коста-Брава",
@@ -413,24 +373,6 @@
    "months": "all"
   },
   {
-   "group": "https://www.facebook.com/groups/nasha.tarragona",
-   "name": "НАША ТАРРАГОНА!",
-   "region": "Таррагона",
-   "days_of_month": [
-    19
-   ],
-   "months": "odd"
-  },
-  {
-   "group": "https://www.facebook.com/groups/rusohablantes.en.tarragona",
-   "name": "РУССКОЯЗЫЧНАЯ ТАРРАГОНА!",
-   "region": "Таррагона",
-   "days_of_month": [
-    19
-   ],
-   "months": "even"
-  },
-  {
    "group": "https://www.facebook.com/groups/227936197608977",
    "name": "Українці в Барселоні / Ucranianos en Barcelona",
    "region": "Барселона (укр.)",
@@ -492,15 +434,6 @@
     23
    ],
    "months": "odd"
-  },
-  {
-   "group": "https://www.facebook.com/groups/486987070317206",
-   "name": "Виланова-и-ла-Желтру",
-   "region": "Таррагона",
-   "days_of_month": [
-    23
-   ],
-   "months": "even"
   },
   {
    "group": "https://www.facebook.com/groups/1816797461901938",
@@ -575,15 +508,6 @@
    "months": "even"
   },
   {
-   "group": "https://www.facebook.com/groups/484086943623524",
-   "name": "Виланова, Калафель, Таррагона, Реус, Салоу",
-   "region": "Таррагона",
-   "days_of_month": [
-    28
-   ],
-   "months": "all"
-  },
-  {
    "group": "https://www.facebook.com/groups/922497465088046",
    "name": "Обо всём в Ллорет-де-Мар",
    "region": "Коста-Брава",
@@ -602,15 +526,6 @@
    "months": "even"
   },
   {
-   "group": "https://www.facebook.com/groups/tarragona.anuncios",
-   "name": "ОБЪЯВЛЕНИЯ ТАРРАГОНА / САЛОУ",
-   "region": "Таррагона",
-   "days_of_month": [
-    29
-   ],
-   "months": "all"
-  },
-  {
    "group": "https://www.facebook.com/groups/1398844380569020",
    "name": "Українці в Бланес, Лорет, Тосса",
    "region": "Коста-Брава (укр.)",
@@ -618,15 +533,6 @@
     29
    ],
    "months": "odd"
-  },
-  {
-   "group": "https://www.facebook.com/groups/630954527328816",
-   "name": "Українці в Таррагоні",
-   "region": "Таррагона (укр.)",
-   "days_of_month": [
-    29
-   ],
-   "months": "even"
   },
   {
    "group": "https://www.facebook.com/groups/lloretdemarchat",
@@ -654,6 +560,76 @@
     30
    ],
    "months": "even"
+  },
+  {
+   "group": "https://www.facebook.com/groups/SalouRusa",
+   "name": "Русская Salou",
+   "region": "Таррагона",
+   "days_of_month": [
+    4,
+    19
+   ],
+   "months": "all",
+   "activity": "5,4 тыс. участников, ~170 постов в месяц (23.12.2026)"
+  },
+  {
+   "group": "https://www.facebook.com/groups/tarragona.anuncios",
+   "name": "ОБЪЯВЛЕНИЯ ТАРРАГОНА / САЛОУ",
+   "region": "Таррагона",
+   "days_of_month": [
+    10,
+    25
+   ],
+   "months": "all",
+   "activity": "2,3 тыс., ~90 постов в месяц; посты проходят (23.12.2026)"
+  },
+  {
+   "group": "https://www.facebook.com/groups/rusohablantes.en.tarragona",
+   "name": "РУССКОЯЗЫЧНАЯ ТАРРАГОНА!",
+   "region": "Таррагона",
+   "days_of_month": [
+    2
+   ],
+   "months": "all",
+   "activity": "1,7 тыс., ~125 постов в месяц (23.12.2026)"
+  },
+  {
+   "group": "https://www.facebook.com/groups/484086943623524",
+   "name": "Виланова, Калафель, Таррагона, Реус, Салоу",
+   "region": "Таррагона",
+   "days_of_month": [
+    12
+   ],
+   "months": "all",
+   "activity": "608 участников, ~50 постов в месяц; посты проходят (23.12.2026)"
+  },
+  {
+   "group": "https://www.facebook.com/groups/nash.salou",
+   "name": "НАШ САЛОУ!",
+   "region": "Таррагона",
+   "days_of_month": [
+    21
+   ],
+   "months": "all",
+   "activity": "1 тыс., ~40 постов в месяц (23.12.2026)"
+  },
+  {
+   "group": "https://www.facebook.com/groups/486987070317206",
+   "name": "Виланова-и-ла-Желтру",
+   "region": "Таррагона",
+   "days_of_month": [
+    28
+   ],
+   "months": "odd",
+   "activity": "264 участника, ~10 постов в месяц; пост 3.12 прошёл (23.12.2026)"
+  }
+ ],
+ "tarragona_candidates": [
+  {
+   "group": "https://www.facebook.com/groups/salouspain",
+   "name": "Салоу - Таррагона - Коста Дорада",
+   "activity": "9,7 тыс., ~190 постов в месяц",
+   "note": "«Есть Решение» не участник; реклама только по согласованию с админом"
   }
  ]
 }
