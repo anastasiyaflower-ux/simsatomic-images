@@ -1,0 +1,348 @@
+{
+ "about": "Постоянный план объявлений АА в группах Facebook, одобрен Настей 23.12.2026. Повторяется каждый месяц с 2027-01-01. Запись выходит в день, если число месяца есть в days_of_month, или если сегодня weekday и это n-й такой день месяца (nth_in_month).",
+ "holiday_until": "2027-01-06",
+ "texts_holiday": {
+  "A": "В праздничные дни собрания Анонимных Алкоголиков на русском языке проходят как обычно — онлайн и в городах Испании.\n🗓 Расписание по городам: https://aaru.es/groups/\n📞 Инфолиния (звонок, WhatsApp): +34 617 227 782\nGrupo de habla rusa",
+  "B": "В праздничные дни собрания Анонимных Алкоголиков на русском языке в Мадриде проходят как обычно.\n🗓 Среда, 19:00–20:30, C. de Elvas, 2, Carabanchel\nДругие города и онлайн: https://aaru.es/groups/\n📞 Инфолиния (звонок, WhatsApp): +34 617 227 782\nGrupo de habla rusa",
+  "V": "В праздничные дни собрания Анонимных Алкоголиков на русском языке проходят как обычно — онлайн и в городах Испании.\n📞 Инфолиния (звонок, WhatsApp): +34 617 227 782\nGrupo de habla rusa"
+ },
+ "images_holiday": {
+  "A": "https://raw.githubusercontent.com/anastasiyaflower-ux/simsatomic-images/main/aa/2026-12-holidays.jpg",
+  "B": "https://raw.githubusercontent.com/anastasiyaflower-ux/simsatomic-images/main/aa/2026-12-holidays.jpg",
+  "V": "https://raw.githubusercontent.com/anastasiyaflower-ux/simsatomic-images/main/aa/2026-12-holidays-nosite.jpg"
+ },
+ "texts_regular": null,
+ "images_regular": null,
+ "groups": [
+  {
+   "group": "https://www.facebook.com/groups/1644670536270265",
+   "name": "Испания: переезд, работа, жильё",
+   "region": "Испания",
+   "text": "V",
+   "days_of_month": [
+    1,
+    8,
+    15,
+    22
+   ],
+   "note": "1 пост в сутки, без ссылок"
+  },
+  {
+   "group": "https://www.facebook.com/groups/480778534615491",
+   "name": "Доска объявлений Испании",
+   "region": "Испания",
+   "text": "A",
+   "days_of_month": [
+    2,
+    9,
+    16,
+    23
+   ],
+   "note": "модератор одобряет; не платить"
+  },
+  {
+   "group": "https://www.facebook.com/groups/4ru.publicidad",
+   "name": "Реклама и объявления в Испании",
+   "region": "Испания",
+   "text": "A",
+   "days_of_month": [
+    3,
+    10,
+    17,
+    24
+   ]
+  },
+  {
+   "group": "https://www.facebook.com/groups/551818435279660",
+   "name": "Русскоговорящая Испания",
+   "region": "Испания",
+   "text": "A",
+   "days_of_month": [
+    4,
+    11,
+    18,
+    25
+   ]
+  },
+  {
+   "group": "https://www.facebook.com/groups/advinspain",
+   "name": "Объявления и реклама в Испании",
+   "region": "Испания",
+   "text": "A",
+   "days_of_month": [
+    5,
+    12,
+    19,
+    26
+   ]
+  },
+  {
+   "group": "https://www.facebook.com/groups/757983231288935",
+   "name": "Доска объявлений N1 в Испании",
+   "region": "Испания",
+   "text": "A",
+   "days_of_month": [
+    6,
+    13,
+    20,
+    27
+   ]
+  },
+  {
+   "group": "https://www.facebook.com/groups/uslugi.info",
+   "name": "Услуги в Испании",
+   "region": "Испания",
+   "text": "A",
+   "days_of_month": [
+    7,
+    14,
+    21,
+    28
+   ],
+   "note": "не чаще раза в неделю"
+  },
+  {
+   "group": "https://www.facebook.com/groups/578272887041869",
+   "name": "Валенсия объявления",
+   "region": "Валенсия",
+   "text": "A",
+   "days_of_month": [
+    1,
+    8,
+    15,
+    22
+   ]
+  },
+  {
+   "group": "https://www.facebook.com/groups/1732752020296135",
+   "name": "Доска объявлений в городе Торревьеха",
+   "region": "Торревьеха",
+   "text": "A",
+   "days_of_month": [
+    2,
+    16
+   ]
+  },
+  {
+   "group": "https://www.facebook.com/groups/788689782689213",
+   "name": "Торревьеха.ES",
+   "region": "Торревьеха",
+   "text": "A",
+   "days_of_month": [
+    5,
+    19
+   ]
+  },
+  {
+   "group": "https://www.facebook.com/groups/426379804462179",
+   "name": "Русскоговорящая Торревьеха и окрестности",
+   "region": "Торревьеха",
+   "text": "A",
+   "days_of_month": [
+    9,
+    23
+   ]
+  },
+  {
+   "group": "https://www.facebook.com/groups/692232108992086",
+   "name": "Торревьеха. Всё от А до Я",
+   "region": "Торревьеха",
+   "text": "V",
+   "days_of_month": [
+    12,
+    26
+   ]
+  },
+  {
+   "group": "https://www.facebook.com/groups/449053035293552",
+   "name": "Доска объявлений Аликанте",
+   "region": "Аликанте",
+   "text": "V",
+   "days_of_month": [
+    3,
+    17
+   ]
+  },
+  {
+   "group": "https://www.facebook.com/groups/RusosEnMalaga",
+   "name": "Русская Malaga",
+   "region": "Малага",
+   "text": "V",
+   "days_of_month": [
+    4,
+    18
+   ]
+  },
+  {
+   "group": "https://www.facebook.com/groups/1849428208428401",
+   "name": "Малага — Марбелья для вас",
+   "region": "Малага",
+   "text": "A",
+   "days_of_month": [
+    7,
+    21
+   ]
+  },
+  {
+   "group": "https://www.facebook.com/groups/432187415958983",
+   "name": "Валенсия. Площадка объявлений",
+   "region": "Валенсия",
+   "text": "A",
+   "days_of_month": [
+    11,
+    25
+   ]
+  },
+  {
+   "group": "https://www.facebook.com/groups/734496337287568",
+   "name": "Объявления Валенсии",
+   "region": "Валенсия",
+   "text": "V",
+   "days_of_month": [
+    14,
+    28
+   ]
+  },
+  {
+   "group": "https://www.facebook.com/groups/sosedivispanii",
+   "name": "Соседи в Испании",
+   "region": "Испания",
+   "text": "A",
+   "days_of_month": [
+    6,
+    20
+   ]
+  },
+  {
+   "group": "https://www.facebook.com/groups/332443753949101",
+   "name": "Объявления Мадрид",
+   "region": "Мадрид",
+   "text": "B",
+   "days_of_month": [
+    10,
+    24
+   ]
+  },
+  {
+   "group": "https://www.facebook.com/groups/2673880476142971",
+   "name": "Испания | Работа | Объявления | Помощь",
+   "region": "Испания",
+   "text": "A",
+   "days_of_month": [
+    13,
+    27
+   ]
+  },
+  {
+   "group": "https://www.facebook.com/groups/1018345935599631",
+   "name": "Объявления Испании",
+   "region": "Испания",
+   "text": "A",
+   "days_of_month": [
+    1,
+    15
+   ]
+  },
+  {
+   "group": "https://www.facebook.com/groups/intelligentnayaispaniya",
+   "name": "Валенсия реклама",
+   "region": "Валенсия",
+   "text": "V",
+   "days_of_month": [
+    29
+   ]
+  },
+  {
+   "group": "https://www.facebook.com/groups/vivoenEspana",
+   "name": "Я живу в Испании",
+   "region": "Испания",
+   "text": "A",
+   "days_of_month": [
+    30
+   ]
+  },
+  {
+   "group": "https://www.facebook.com/groups/asturiaspain",
+   "name": "Русскоязычная Астурия",
+   "region": "Астурия",
+   "text": "A",
+   "days_of_month": [
+    29
+   ]
+  },
+  {
+   "group": "https://www.facebook.com/groups/russiansinmadrid",
+   "name": "Русские в Мадриде",
+   "region": "Мадрид",
+   "text": "B",
+   "days_of_month": [
+    30
+   ]
+  },
+  {
+   "group": "https://www.facebook.com/groups/1739168450020360",
+   "name": "Наши в Мадриде",
+   "region": "Мадрид",
+   "text": "B",
+   "days_of_month": [
+    2
+   ]
+  },
+  {
+   "group": "https://www.facebook.com/groups/261010866897587",
+   "name": "Бильбао. Страна Басков",
+   "region": "Страна Басков",
+   "text": "A",
+   "days_of_month": [
+    3
+   ]
+  },
+  {
+   "group": "https://www.facebook.com/groups/russian.espana",
+   "name": "Русскоязычная Испания (78 тыс.)",
+   "region": "Испания",
+   "text": "A",
+   "weekday": "fri",
+   "nth_in_month": [
+    2,
+    4
+   ],
+   "note": "только пн и пт"
+  },
+  {
+   "group": "https://www.facebook.com/groups/valenciana",
+   "name": "Испания, Валенсия, Аликанте, Кастельон",
+   "region": "Валенсия",
+   "text": "V",
+   "weekday": "wed",
+   "nth_in_month": [
+    1,
+    3
+   ],
+   "note": "только среда"
+  },
+  {
+   "group": "https://www.facebook.com/groups/1662528957298638",
+   "name": "iberonyX (Марбелья — Малага)",
+   "region": "Малага",
+   "text": "A",
+   "weekday": "mon",
+   "nth_in_month": [
+    2,
+    4
+   ],
+   "note": "реклама по понедельникам"
+  },
+  {
+   "group": "https://www.facebook.com/groups/955189376814727",
+   "name": "Астурия для русскоязычных",
+   "region": "Астурия",
+   "text": "A",
+   "weekday": "mon",
+   "nth_in_month": [
+    1
+   ],
+   "note": "бесплатно по понедельникам"
+  }
+ ]
+}
