@@ -7,7 +7,22 @@
   "427643749432064": "пост висит на проверке у админа с 07.10.2025 (проверено 23.12.2026)",
   "devochkitarragona": "пост висит на проверке у админа с 06.11.2025; реклама через админа (проверено 23.12.2026)",
   "489047374826471": "испаноязычная группа Салоу; пост висит на проверке у админа с 28.08.2026 (проверено 23.12.2026)",
-  "630954527328816": "украиноязычная; 3 поста висят на проверке у админа с 27.10.2026 (проверено 23.12.2026)"
+  "630954527328816": "украиноязычная; 3 поста висят на проверке у админа с 27.10.2026 (проверено 23.12.2026)",
+  "270875648301520": "пост «Есть Решение» висит на проверке у админа с 30.10.2025, после этого постов не выходило (проверено 23.12.2026)",
+  "829147767229340": "пост «Есть Решение» висит на проверке у админа с 15.12.2025 (4 поста), после этого постов не выходило (проверено 23.12.2026)",
+  "uaenbarcelona": "пост «Есть Решение» висит на проверке у админа с 27.10.2026, после этого постов не выходило (проверено 23.12.2026)",
+  "271858111494847": "пост «Есть Решение» висит на проверке у админа с 21.10.2025, после этого постов не выходило (проверено 23.12.2026)",
+  "devochki.sabadell.terrassa": "пост «Есть Решение» висит на проверке у админа с 09.12.2025, после этого постов не выходило (проверено 23.12.2026)",
+  "devochki.blanes": "пост «Есть Решение» висит на проверке у админа с 20.09.2025, после этого постов не выходило (проверено 23.12.2026)",
+  "734124268389242": "пост «Есть Решение» висит на проверке у админа с 14.08.2025, после этого постов не выходило (проверено 23.12.2026)",
+  "274418109870064": "пост «Есть Решение» висит на проверке у админа с 16.10.2026 (4 поста), после этого постов не выходило (проверено 23.12.2026)",
+  "307757182106405": "пост «Есть Решение» висит на проверке у админа с 17.04.2026, после этого постов не выходило (проверено 23.12.2026)",
+  "adsbarcelona": "пост «Есть Решение» висит на проверке у админа с 28.09.2025, после этого постов не выходило (проверено 23.12.2026)",
+  "277895427881928": "пост «Есть Решение» висит на проверке у админа с 27.10.2026, после этого постов не выходило (проверено 23.12.2026)",
+  "3138898349695258": "пост «Есть Решение» висит на проверке у админа с 13.10.2025, после этого постов не выходило (проверено 23.12.2026)",
+  "2297579050382201": "пост «Есть Решение» висит на проверке у админа с 27.11.2025, после этого постов не выходило (проверено 23.12.2026)",
+  "devochki.badalona": "пост «Есть Решение» висит на проверке у админа с 21.08.2026, после этого постов не выходило (проверено 23.12.2026)",
+  "devochki.lloretdemar": "пост «Есть Решение» висит на проверке у админа с 21.10.2025, после этого постов не выходило (проверено 23.12.2026)"
  },
  "text": {
   "A": "Хотите бросить пить? Возможно, Анонимные Алкоголики смогут вам помочь. Русскоязычные собрания открыты для всех, у кого есть желание бросить пить. Без взносов и без регистрации.\n📍 Барселона: Plaça de Bonet i Muixí, 5 (метро L1, L5 Plaça de Sants)\nвторник и четверг 19:30–21:00, воскресенье 19:00–20:30\n📍 Таррагона: C/ Popular, 2, Parroquia de Sant Pau\nсуббота 17:00–18:30\n🗓 Онлайн-собрания и другие города: https://aaru.es/groups/\n📞 Инфолиния (звонок, WhatsApp): +34 617 227 782\nGrupo de habla rusa",
@@ -16,550 +31,513 @@
  },
  "groups": [
   {
-   "group": "https://www.facebook.com/groups/811338899553664",
-   "name": "Объявления в Барселоне",
+   "group": "https://www.facebook.com/groups/anuncios.barcelona.gratis",
+   "name": "Anuncios Barcelona Gratis",
    "region": "Барселона",
    "days_of_month": [
     1,
     16
    ],
-   "months": "all"
-  },
-  {
-   "group": "https://www.facebook.com/groups/bcn.info",
-   "name": "БАРСЕЛОНА – ИНФО",
-   "region": "Барселона",
-   "days_of_month": [
-    1
-   ],
-   "months": "odd"
-  },
-  {
-   "group": "https://www.facebook.com/groups/slavyanskayabarcelona",
-   "name": "СЛАВЯНСКАЯ БАРСЕЛОНА",
-   "region": "Барселона",
-   "days_of_month": [
-    1
-   ],
-   "months": "even"
-  },
-  {
-   "group": "https://www.facebook.com/groups/645942139217652",
-   "name": "Справочник Барселоны",
-   "region": "Барселона",
-   "days_of_month": [
-    2
-   ],
-   "months": "all"
-  },
-  {
-   "group": "https://www.facebook.com/groups/barcelonamaresme",
-   "name": "Испания | Каталония | Барселона | Maresme",
-   "region": "Барселона",
-   "days_of_month": [
-    3,
-    18
-   ],
-   "months": "all"
-  },
-  {
-   "group": "https://www.facebook.com/groups/ukraniansinbarcelona",
-   "name": "Українці в Барселоні (New in Barcelona)",
-   "region": "Барселона (укр.)",
-   "days_of_month": [
-    3
-   ],
-   "months": "odd"
-  },
-  {
-   "group": "https://www.facebook.com/groups/183064658896720",
-   "name": "Барселона для Українців",
-   "region": "Барселона (укр.)",
-   "days_of_month": [
-    3
-   ],
-   "months": "even"
-  },
-  {
-   "group": "https://www.facebook.com/groups/gentes.catalan",
-   "name": "Барселона Каталуния Объявления",
-   "region": "Барселона",
-   "days_of_month": [
-    4
-   ],
-   "months": "all"
-  },
-  {
-   "group": "https://www.facebook.com/groups/511015257086058",
-   "name": "Русскоговорящие в Барселоне",
-   "region": "Барселона",
-   "days_of_month": [
-    5,
-    20
-   ],
-   "months": "all"
-  },
-  {
-   "group": "https://www.facebook.com/groups/rusas.rusos.barcelona",
-   "name": "Rusas y Rusos en Barcelona",
-   "region": "Барселона",
-   "days_of_month": [
-    5
-   ],
-   "months": "odd"
-  },
-  {
-   "group": "https://www.facebook.com/groups/270875648301520",
-   "name": "Русскоязычная Барселона и пригороды",
-   "region": "Барселона",
-   "days_of_month": [
-    5
-   ],
-   "months": "even"
-  },
-  {
-   "group": "https://www.facebook.com/groups/829147767229340",
-   "name": "Доска объявлений – Барселона",
-   "region": "Барселона",
-   "days_of_month": [
-    6
-   ],
-   "months": "all"
-  },
-  {
-   "group": "https://www.facebook.com/groups/537635061803129",
-   "name": "БАРСЕЛОНА",
-   "region": "Барселона",
-   "days_of_month": [
-    7,
-    22
-   ],
-   "months": "all"
-  },
-  {
-   "group": "https://www.facebook.com/groups/ukrainiansbarcelona",
-   "name": "Українці | Барселона",
-   "region": "Барселона (укр.)",
-   "days_of_month": [
-    7
-   ],
-   "months": "odd"
-  },
-  {
-   "group": "https://www.facebook.com/groups/uaenbarcelona",
-   "name": "Ucranianos en Barcelona / Українці Барселони",
-   "region": "Барселона (укр.)",
-   "days_of_month": [
-    7
-   ],
-   "months": "even"
-  },
-  {
-   "group": "https://www.facebook.com/groups/271858111494847",
-   "name": "Русские в Барселоне",
-   "region": "Барселона",
-   "days_of_month": [
-    8
-   ],
-   "months": "all"
+   "months": "all",
+   "activity": "6,9 тыс. участников, 697 постов в месяц (23.12.2026)",
+   "level": 1
   },
   {
    "group": "https://www.facebook.com/groups/839138447596862",
    "name": "Барселона онлайн",
    "region": "Барселона",
    "days_of_month": [
-    9,
-    24
+    2,
+    17
    ],
-   "months": "all"
+   "months": "all",
+   "activity": "3,9 тыс. участников, 688 постов в месяц (23.12.2026)",
+   "level": 1
   },
   {
-   "group": "https://www.facebook.com/groups/2318381971570321",
-   "name": "Девочки Барселоны и окрестностей (Baix Llobregat)",
-   "region": "Пригороды",
+   "group": "https://www.facebook.com/groups/ukrainiansbarcelona",
+   "name": "Українці | Барселона",
+   "region": "Барселона (укр.)",
    "days_of_month": [
-    9
+    3,
+    18
    ],
-   "months": "odd"
+   "months": "all",
+   "activity": "14,6 тыс. участников, 642 постов в месяц (23.12.2026)",
+   "level": 1
   },
   {
-   "group": "https://www.facebook.com/groups/anuncios.barcelona.gratis",
-   "name": "Anuncios Barcelona Gratis",
+   "group": "https://www.facebook.com/groups/811338899553664",
+   "name": "Объявления в Барселоне",
    "region": "Барселона",
    "days_of_month": [
-    9
+    4,
+    19
    ],
-   "months": "even"
-  },
-  {
-   "group": "https://www.facebook.com/groups/devochki.casteldefels.gavamar.sitges",
-   "name": "Девочки Кастельдефельс, Гава, Ситжес",
-   "region": "Пригороды",
-   "days_of_month": [
-    10
-   ],
-   "months": "odd"
-  },
-  {
-   "group": "https://www.facebook.com/groups/devochki.sabadell.terrassa",
-   "name": "Девочки и мальчики Сабадель, Террасса",
-   "region": "Пригороды",
-   "days_of_month": [
-    10
-   ],
-   "months": "even"
-  },
-  {
-   "group": "https://www.facebook.com/groups/930715078985548",
-   "name": "ANUNCIOS / ОБЪЯВЛЕНИЯ БАРСЕЛОНА",
-   "region": "Барселона",
-   "days_of_month": [
-    11,
-    26
-   ],
-   "months": "all"
-  },
-  {
-   "group": "https://www.facebook.com/groups/devochki.blanes",
-   "name": "Девочки и мальчики Бланеса",
-   "region": "Коста-Брава",
-   "days_of_month": [
-    11
-   ],
-   "months": "odd"
-  },
-  {
-   "group": "https://www.facebook.com/groups/1243060612536559",
-   "name": "Жирона, Коста-Брава",
-   "region": "Жирона",
-   "days_of_month": [
-    11
-   ],
-   "months": "even"
-  },
-  {
-   "group": "https://www.facebook.com/groups/cataluna.anuncios",
-   "name": "БЕСПЛАТНЫЕ ОБЪЯВЛЕНИЯ БАРСЕЛОНА",
-   "region": "Барселона",
-   "days_of_month": [
-    12
-   ],
-   "months": "all"
-  },
-  {
-   "group": "https://www.facebook.com/groups/734124268389242",
-   "name": "Доска объявлений – Барселона, Кастельдефельс, Гава",
-   "region": "Пригороды",
-   "days_of_month": [
-    13
-   ],
-   "months": "all"
-  },
-  {
-   "group": "https://www.facebook.com/groups/devochki.bcn.es",
-   "name": "Девочки и мальчики Барселоны и пригородов 2026",
-   "region": "Барселона",
-   "days_of_month": [
-    13
-   ],
-   "months": "odd"
-  },
-  {
-   "group": "https://www.facebook.com/groups/baraholkabarsa",
-   "name": "Барахолка/Барселона/Испания",
-   "region": "Барселона",
-   "days_of_month": [
-    13
-   ],
-   "months": "even"
-  },
-  {
-   "group": "https://www.facebook.com/groups/141728069232889",
-   "name": "Барселона, Испания!",
-   "region": "Барселона",
-   "days_of_month": [
-    14
-   ],
-   "months": "all"
-  },
-  {
-   "group": "https://www.facebook.com/groups/274418109870064",
-   "name": "Barcelona / Барселона – Объявления",
-   "region": "Барселона",
-   "days_of_month": [
-    14
-   ],
-   "months": "odd"
+   "months": "all",
+   "activity": "14,5 тыс. участников, 632 постов в месяц (23.12.2026)",
+   "level": 1
   },
   {
    "group": "https://www.facebook.com/groups/devochki.barcelona",
    "name": "Девочки и мальчики Барселоны",
    "region": "Барселона",
    "days_of_month": [
-    14
+    5,
+    20
    ],
-   "months": "even"
-  },
-  {
-   "group": "https://www.facebook.com/groups/498908665841795",
-   "name": "БАРСЕЛОНА – русскоговорящие: реклама, новости",
-   "region": "Барселона",
-   "days_of_month": [
-    15
-   ],
-   "months": "all"
-  },
-  {
-   "group": "https://www.facebook.com/groups/510258446109845",
-   "name": "Сарафанное радио Ллорет-де-Мар",
-   "region": "Коста-Брава",
-   "days_of_month": [
-    15
-   ],
-   "months": "even"
-  },
-  {
-   "group": "https://www.facebook.com/groups/307757182106405",
-   "name": "Українці в Іспанії – Барселона",
-   "region": "Барселона (укр.)",
-   "days_of_month": [
-    16
-   ],
-   "months": "odd"
-  },
-  {
-   "group": "https://www.facebook.com/groups/577271531457951",
-   "name": "Дівчулі і hombres Барселони",
-   "region": "Барселона (укр.)",
-   "days_of_month": [
-    16
-   ],
-   "months": "even"
-  },
-  {
-   "group": "https://www.facebook.com/groups/adsbarcelona",
-   "name": "Барселона Объявления",
-   "region": "Барселона",
-   "days_of_month": [
-    17
-   ],
-   "months": "all"
+   "months": "all",
+   "activity": "58 тыс. участников, 607 постов в месяц (23.12.2026)",
+   "level": 1
   },
   {
    "group": "https://www.facebook.com/groups/45289280974",
    "name": "Русские (и не-) в Барселоне",
    "region": "Барселона",
    "days_of_month": [
-    18
-   ],
-   "months": "odd"
-  },
-  {
-   "group": "https://www.facebook.com/groups/1441461696076047",
-   "name": "Русские в Барселоне",
-   "region": "Барселона",
-   "days_of_month": [
-    18
-   ],
-   "months": "even"
-  },
-  {
-   "group": "https://www.facebook.com/groups/510351909316255",
-   "name": "Барселона ОБЪЯВЛЕНИЯ ДЛЯ ВСЕХ",
-   "region": "Барселона",
-   "days_of_month": [
-    19
-   ],
-   "months": "all"
-  },
-  {
-   "group": "https://www.facebook.com/groups/227936197608977",
-   "name": "Українці в Барселоні / Ucranianos en Barcelona",
-   "region": "Барселона (укр.)",
-   "days_of_month": [
-    20
-   ],
-   "months": "odd"
-  },
-  {
-   "group": "https://www.facebook.com/groups/277895427881928",
-   "name": "Українці в Барселоні",
-   "region": "Барселона (укр.)",
-   "days_of_month": [
-    20
-   ],
-   "months": "even"
-  },
-  {
-   "group": "https://www.facebook.com/groups/slivcool",
-   "name": "Tablón de anuncios en Barcelona",
-   "region": "Барселона",
-   "days_of_month": [
+    6,
     21
    ],
-   "months": "all"
-  },
-  {
-   "group": "https://www.facebook.com/groups/234607113560361",
-   "name": "Объявления Испания – Барселона!",
-   "region": "Барселона",
-   "days_of_month": [
-    22
-   ],
-   "months": "odd"
-  },
-  {
-   "group": "https://www.facebook.com/groups/1418658918394381",
-   "name": "моя барселона",
-   "region": "Барселона",
-   "days_of_month": [
-    22
-   ],
-   "months": "even"
-  },
-  {
-   "group": "https://www.facebook.com/groups/1751113391812967",
-   "name": "Желтые страницы в Барселоне",
-   "region": "Барселона",
-   "days_of_month": [
-    23
-   ],
-   "months": "all"
-  },
-  {
-   "group": "https://www.facebook.com/groups/3138898349695258",
-   "name": "Сабадель для всех",
-   "region": "Пригороды",
-   "days_of_month": [
-    23
-   ],
-   "months": "odd"
-  },
-  {
-   "group": "https://www.facebook.com/groups/1816797461901938",
-   "name": "Русская Жирона",
-   "region": "Жирона",
-   "days_of_month": [
-    24
-   ],
-   "months": "odd"
-  },
-  {
-   "group": "https://www.facebook.com/groups/devochki.girona",
-   "name": "Девочки и мальчики Жироны",
-   "region": "Жирона",
-   "days_of_month": [
-    24
-   ],
-   "months": "even"
-  },
-  {
-   "group": "https://www.facebook.com/groups/5742134282466586",
-   "name": "ИСПАНИЯ НАШ ДОМ | БАРСЕЛОНА",
-   "region": "Барселона",
-   "days_of_month": [
-    25
-   ],
-   "months": "all"
+   "months": "all",
+   "activity": "27 тыс. участников, 569 постов в месяц (23.12.2026)",
+   "level": 1
   },
   {
    "group": "https://www.facebook.com/groups/2252270111683147",
    "name": "Девочки-подружки! Барселона",
    "region": "Барселона",
    "days_of_month": [
-    26
+    7,
+    22
    ],
-   "months": "odd"
+   "months": "all",
+   "activity": "8,4 тыс. участников, 534 постов в месяц (23.12.2026)",
+   "level": 1
+  },
+  {
+   "group": "https://www.facebook.com/groups/234607113560361",
+   "name": "Объявления Испания – Барселона!",
+   "region": "Барселона",
+   "days_of_month": [
+    8,
+    23
+   ],
+   "months": "all",
+   "activity": "28 тыс. участников, 531 постов в месяц (23.12.2026)",
+   "level": 1
+  },
+  {
+   "group": "https://www.facebook.com/groups/537635061803129",
+   "name": "БАРСЕЛОНА",
+   "region": "Барселона",
+   "days_of_month": [
+    9,
+    24
+   ],
+   "months": "all",
+   "activity": "4,4 тыс. участников, 523 постов в месяц (23.12.2026)",
+   "level": 1
+  },
+  {
+   "group": "https://www.facebook.com/groups/barcelonamaresme",
+   "name": "Испания | Каталония | Барселона | Maresme",
+   "region": "Барселона",
+   "days_of_month": [
+    10,
+    25
+   ],
+   "months": "all",
+   "activity": "10,3 тыс. участников, 500 постов в месяц (23.12.2026)",
+   "level": 1
   },
   {
    "group": "https://www.facebook.com/groups/1118265978598073",
    "name": "Девочки Барселоны. И мальчики тоже",
    "region": "Барселона",
    "days_of_month": [
+    11,
     26
    ],
-   "months": "even"
+   "months": "all",
+   "activity": "11,8 тыс. участников, 499 постов в месяц (23.12.2026)",
+   "level": 1
   },
   {
-   "group": "https://www.facebook.com/groups/2297579050382201",
-   "name": "НашЧат – Барселона",
+   "group": "https://www.facebook.com/groups/510258446109845",
+   "name": "Сарафанное радио Ллорет-де-Мар",
+   "region": "Коста-Брава",
+   "days_of_month": [
+    12,
+    27
+   ],
+   "months": "all",
+   "activity": "11,6 тыс. участников, 458 постов в месяц (23.12.2026)",
+   "level": 1
+  },
+  {
+   "group": "https://www.facebook.com/groups/930715078985548",
+   "name": "ANUNCIOS / ОБЪЯВЛЕНИЯ БАРСЕЛОНА",
    "region": "Барселона",
    "days_of_month": [
-    27
-   ],
-   "months": "all"
-  },
-  {
-   "group": "https://www.facebook.com/groups/devochki.badalona",
-   "name": "Девочки и мальчики Бадалоны",
-   "region": "Пригороды",
-   "days_of_month": [
-    27
-   ],
-   "months": "odd"
-  },
-  {
-   "group": "https://www.facebook.com/groups/devochki.mataro",
-   "name": "Девочки и мальчики Матаро",
-   "region": "Пригороды",
-   "days_of_month": [
-    27
-   ],
-   "months": "even"
-  },
-  {
-   "group": "https://www.facebook.com/groups/922497465088046",
-   "name": "Обо всём в Ллорет-де-Мар",
-   "region": "Коста-Брава",
-   "days_of_month": [
+    13,
     28
    ],
-   "months": "odd"
+   "months": "all",
+   "activity": "3,8 тыс. участников, 444 постов в месяц (23.12.2026)",
+   "level": 1
   },
   {
-   "group": "https://www.facebook.com/groups/devochki.lloretdemar",
-   "name": "Девочки и мальчики Льорет-де-Мар",
-   "region": "Коста-Брава",
+   "group": "https://www.facebook.com/groups/227936197608977",
+   "name": "Українці в Барселоні / Ucranianos en Barcelona",
+   "region": "Барселона (укр.)",
    "days_of_month": [
-    28
+    14,
+    29
    ],
-   "months": "even"
+   "months": "all",
+   "activity": "55 тыс. участников, 444 постов в месяц (23.12.2026)",
+   "level": 1
+  },
+  {
+   "group": "https://www.facebook.com/groups/5742134282466586",
+   "name": "ИСПАНИЯ НАШ ДОМ | БАРСЕЛОНА",
+   "region": "Барселона",
+   "days_of_month": [
+    15
+   ],
+   "months": "all",
+   "activity": "5,4 тыс. участников, 390 постов в месяц (23.12.2026)",
+   "level": 2
+  },
+  {
+   "group": "https://www.facebook.com/groups/511015257086058",
+   "name": "Русскоговорящие в Барселоне",
+   "region": "Барселона",
+   "days_of_month": [
+    30
+   ],
+   "months": "all",
+   "activity": "6,1 тыс. участников, 385 постов в месяц (23.12.2026)",
+   "level": 2
+  },
+  {
+   "group": "https://www.facebook.com/groups/cataluna.anuncios",
+   "name": "БЕСПЛАТНЫЕ ОБЪЯВЛЕНИЯ БАРСЕЛОНА",
+   "region": "Барселона",
+   "days_of_month": [
+    8
+   ],
+   "months": "all",
+   "activity": "3,4 тыс. участников, 327 постов в месяц (23.12.2026)",
+   "level": 2
+  },
+  {
+   "group": "https://www.facebook.com/groups/510351909316255",
+   "name": "Барселона ОБЪЯВЛЕНИЯ ДЛЯ ВСЕХ",
+   "region": "Барселона",
+   "days_of_month": [
+    16
+   ],
+   "months": "all",
+   "activity": "24 тыс. участников, 326 постов в месяц (23.12.2026)",
+   "level": 2
+  },
+  {
+   "group": "https://www.facebook.com/groups/gentes.catalan",
+   "name": "Барселона Каталуния Объявления",
+   "region": "Барселона",
+   "days_of_month": [
+    24
+   ],
+   "months": "all",
+   "activity": "5 тыс. участников, 284 постов в месяц (23.12.2026)",
+   "level": 2
+  },
+  {
+   "group": "https://www.facebook.com/groups/1816797461901938",
+   "name": "Русская Жирона",
+   "region": "Жирона",
+   "days_of_month": [
+    1
+   ],
+   "months": "all",
+   "activity": "5 тыс. участников, 276 постов в месяц (23.12.2026)",
+   "level": 2
+  },
+  {
+   "group": "https://www.facebook.com/groups/498908665841795",
+   "name": "БАРСЕЛОНА – русскоговорящие: реклама, новости",
+   "region": "Барселона",
+   "days_of_month": [
+    9
+   ],
+   "months": "all",
+   "activity": "1,6 тыс. участников, 200 постов в месяц (23.12.2026)",
+   "level": 2
   },
   {
    "group": "https://www.facebook.com/groups/1398844380569020",
    "name": "Українці в Бланес, Лорет, Тосса",
    "region": "Коста-Брава (укр.)",
    "days_of_month": [
-    29
+    17
    ],
-   "months": "odd"
+   "months": "all",
+   "activity": "2,4 тыс. участников, 186 постов в месяц (23.12.2026)",
+   "level": 2
   },
   {
-   "group": "https://www.facebook.com/groups/lloretdemarchat",
-   "name": "Льорет-де-Мар, Испания",
-   "region": "Коста-Брава",
+   "group": "https://www.facebook.com/groups/141728069232889",
+   "name": "Барселона, Испания!",
+   "region": "Барселона",
+   "days_of_month": [
+    26
+   ],
+   "months": "all",
+   "activity": "2,5 тыс. участников, 169 постов в месяц (23.12.2026)",
+   "level": 2
+  },
+  {
+   "group": "https://www.facebook.com/groups/1418658918394381",
+   "name": "моя барселона",
+   "region": "Барселона",
+   "days_of_month": [
+    3
+   ],
+   "months": "all",
+   "activity": "1,7 тыс. участников, 169 постов в месяц (23.12.2026)",
+   "level": 2
+  },
+  {
+   "group": "https://www.facebook.com/groups/ukraniansinbarcelona",
+   "name": "Українці в Барселоні (New in Barcelona)",
+   "region": "Барселона (укр.)",
+   "days_of_month": [
+    11
+   ],
+   "months": "all",
+   "activity": "8,9 тыс. участников, 158 постов в месяц (23.12.2026)",
+   "level": 2
+  },
+  {
+   "group": "https://www.facebook.com/groups/183064658896720",
+   "name": "Барселона для Українців",
+   "region": "Барселона (укр.)",
+   "days_of_month": [
+    18
+   ],
+   "months": "all",
+   "activity": "7,7 тыс. участников, 156 постов в месяц (23.12.2026)",
+   "level": 2
+  },
+  {
+   "group": "https://www.facebook.com/groups/slavyanskayabarcelona",
+   "name": "СЛАВЯНСКАЯ БАРСЕЛОНА",
+   "region": "Барселона",
+   "days_of_month": [
+    27
+   ],
+   "months": "all",
+   "activity": "15,8 тыс. участников, 131 постов в месяц (23.12.2026)",
+   "level": 2
+  },
+  {
+   "group": "https://www.facebook.com/groups/devochki.bcn.es",
+   "name": "Девочки и мальчики Барселоны и пригородов 2026",
+   "region": "Барселона",
+   "days_of_month": [
+    5
+   ],
+   "months": "odd",
+   "activity": "1,1 тыс. участников, 140 постов в месяц (23.12.2026)",
+   "level": 3
+  },
+  {
+   "group": "https://www.facebook.com/groups/1751113391812967",
+   "name": "Желтые страницы в Барселоне",
+   "region": "Барселона",
+   "days_of_month": [
+    5
+   ],
+   "months": "even",
+   "activity": "2,6 тыс. участников, 124 постов в месяц (23.12.2026)",
+   "level": 3
+  },
+  {
+   "group": "https://www.facebook.com/groups/baraholkabarsa",
+   "name": "Барахолка/Барселона/Испания",
+   "region": "Барселона",
    "days_of_month": [
     30
    ],
-   "months": "all"
+   "months": "odd",
+   "activity": "6 тыс. участников, 114 постов в месяц (23.12.2026)",
+   "level": 3
+  },
+  {
+   "group": "https://www.facebook.com/groups/devochki.casteldefels.gavamar.sitges",
+   "name": "Девочки Кастельдефельс, Гава, Ситжес",
+   "region": "Пригороды",
+   "days_of_month": [
+    30
+   ],
+   "months": "even",
+   "activity": "4,8 тыс. участников, 100 постов в месяц (23.12.2026)",
+   "level": 3
+  },
+  {
+   "group": "https://www.facebook.com/groups/1243060612536559",
+   "name": "Жирона, Коста-Брава",
+   "region": "Жирона",
+   "days_of_month": [
+    6
+   ],
+   "months": "odd",
+   "activity": "5,6 тыс. участников, 94 постов в месяц (23.12.2026)",
+   "level": 3
   },
   {
    "group": "https://www.facebook.com/groups/170765566282140",
    "name": "Русские в Каталонии",
    "region": "Барселона",
    "days_of_month": [
-    30
+    6
    ],
-   "months": "odd"
+   "months": "even",
+   "activity": "2,1 тыс. участников, 75 постов в месяц (23.12.2026)",
+   "level": 3
+  },
+  {
+   "group": "https://www.facebook.com/groups/lloretdemarchat",
+   "name": "Льорет-де-Мар, Испания",
+   "region": "Коста-Брава",
+   "days_of_month": [
+    29
+   ],
+   "months": "odd",
+   "activity": "672 участников, 73 постов в месяц (23.12.2026)",
+   "level": 3
+  },
+  {
+   "group": "https://www.facebook.com/groups/slivcool",
+   "name": "Tablón de anuncios en Barcelona",
+   "region": "Барселона",
+   "days_of_month": [
+    29
+   ],
+   "months": "even",
+   "activity": "2,2 тыс. участников, 64 постов в месяц (23.12.2026)",
+   "level": 3
+  },
+  {
+   "group": "https://www.facebook.com/groups/rusas.rusos.barcelona",
+   "name": "Rusas y Rusos en Barcelona",
+   "region": "Барселона",
+   "days_of_month": [
+    7
+   ],
+   "months": "odd",
+   "activity": "1,8 тыс. участников, 54 постов в месяц (23.12.2026)",
+   "level": 3
+  },
+  {
+   "group": "https://www.facebook.com/groups/577271531457951",
+   "name": "Дівчулі і hombres Барселони",
+   "region": "Барселона (укр.)",
+   "days_of_month": [
+    7
+   ],
+   "months": "even",
+   "activity": "1,5 тыс. участников, 50 постов в месяц (23.12.2026)",
+   "level": 3
+  },
+  {
+   "group": "https://www.facebook.com/groups/devochki.girona",
+   "name": "Девочки и мальчики Жироны",
+   "region": "Жирона",
+   "days_of_month": [
+    23
+   ],
+   "months": "odd",
+   "activity": "2 тыс. участников, 49 постов в месяц (23.12.2026)",
+   "level": 3
+  },
+  {
+   "group": "https://www.facebook.com/groups/bcn.info",
+   "name": "БАРСЕЛОНА – ИНФО",
+   "region": "Барселона",
+   "days_of_month": [
+    28
+   ],
+   "months": "even",
+   "activity": "9,6 тыс. участников, 48 постов в месяц (23.12.2026)",
+   "level": 3
+  },
+  {
+   "group": "https://www.facebook.com/groups/devochki.mataro",
+   "name": "Девочки и мальчики Матаро",
+   "region": "Пригороды",
+   "days_of_month": [
+    13
+   ],
+   "months": "odd",
+   "activity": "1,2 тыс. участников, 44 постов в месяц (23.12.2026)",
+   "level": 3
   },
   {
    "group": "https://www.facebook.com/groups/inna300587inna",
    "name": "Барселона (Barna)",
    "region": "Барселона",
    "days_of_month": [
-    30
+    13
    ],
-   "months": "even"
+   "months": "even",
+   "activity": "2,8 тыс. участников, 28 постов в месяц (23.12.2026)",
+   "level": 3
+  },
+  {
+   "group": "https://www.facebook.com/groups/645942139217652",
+   "name": "Справочник Барселоны",
+   "region": "Барселона",
+   "days_of_month": [
+    22
+   ],
+   "months": "odd",
+   "activity": "19,1 тыс. участников, 21 постов в месяц (23.12.2026)",
+   "level": 3
+  },
+  {
+   "group": "https://www.facebook.com/groups/2318381971570321",
+   "name": "Девочки Барселоны и окрестностей (Baix Llobregat)",
+   "region": "Пригороды",
+   "days_of_month": [
+    23
+   ],
+   "months": "even",
+   "activity": "4,9 тыс. участников, 12 постов в месяц (23.12.2026)",
+   "level": 3
+  },
+  {
+   "group": "https://www.facebook.com/groups/1441461696076047",
+   "name": "Русские в Барселоне",
+   "region": "Барселона",
+   "days_of_month": [
+    14
+   ],
+   "months": "odd",
+   "activity": "8 тыс. участников, ? постов в месяц (23.12.2026)",
+   "level": 3
+  },
+  {
+   "group": "https://www.facebook.com/groups/922497465088046",
+   "name": "Обо всём в Ллорет-де-Мар",
+   "region": "Коста-Брава",
+   "days_of_month": [
+    14
+   ],
+   "months": "even",
+   "activity": "6,8 тыс. участников, ? постов в месяц (23.12.2026)",
+   "level": 3
   },
   {
    "group": "https://www.facebook.com/groups/SalouRusa",
@@ -630,6 +608,20 @@
    "name": "Салоу - Таррагона - Коста Дорада",
    "activity": "9,7 тыс., ~190 постов в месяц",
    "note": "«Есть Решение» вступил 23.12.2026; 23.12 в 18:49 написали админу Vadim Popov в Messenger, ждём ответа. В план добавлять только после его согласия."
+  }
+ ],
+ "barcelona_candidates": [
+  {
+   "group": "https://www.facebook.com/groups/obyavleniya.barselony.bez.ogranicheniy",
+   "name": "★ ОБЪЯВЛЕНИЯ БАРСЕЛОНЫ БЕЗ ОГРАНИЧЕНИЙ ★",
+   "activity": "15,6 тыс., ~720 постов в месяц",
+   "note": "«Есть Решение» не участник; правила: без флуда, объявления про Барселону/Испанию"
+  },
+  {
+   "group": "https://www.facebook.com/groups/asemdi",
+   "name": "Объявления Барселона и Каталония",
+   "activity": "14,9 тыс., ~360 постов в месяц",
+   "note": "«Есть Решение» не участник; реклама не чаще 1 раза в неделю, обязателен хэштег города (#Barcelona)"
   }
  ]
 }
